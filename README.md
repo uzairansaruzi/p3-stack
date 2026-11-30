@@ -33,9 +33,9 @@ cd p3-stack
 
 ## Skills
 
-architect, arena, automate-me, benchmark-checklist, blast-radius, bro, correct, create-formal-verification-skill, create-verification-skill, figure-it-out, how, in-your-own-words, interrogate, ketchup, ketchup-video, maintain-formal-verification-skill, maintain-verification-skill, make-bot-ui, no-comments, p3-help, recall, reflect, setup-p3, sharpen, show-me-your-work, statechart, swarm, tdd, teach, technical-writing, typescript-best-practices, unslop, why.
+architect, arena, automate-me, benchmark-checklist, blast-radius, bro, correct, create-formal-verification-skill, create-verification-skill, figure-it-out, how, in-your-own-words, interrogate, ketchup, ketchup-video, maintain-formal-verification-skill, maintain-verification-skill, make-bot-ui, no-comments, p3-help, recall, reflect, reframe, setup-p3, sharpen, show-me-your-work, statechart, swarm, tdd, teach, technical-writing, typescript-best-practices, unslop, why.
 
-`statechart` vendors pstack's TLA+ statechart scripts (without their test corpus). It needs Node 22.18+ and, on first run, `mise` to install TLC and Java, or `TLA2TOOLS` and `JAVA` set to an existing `tla2tools.jar` and Java 11+.
+`statechart` vendors pstack's TLA+ and Lean 4 statechart scripts (without their test corpus). It needs Node 22.18+. For TLA+, the first run uses `mise` to install TLC and Java, or `TLA2TOOLS` and `JAVA` set to an existing `tla2tools.jar` and Java 11+. For Lean 4, it needs Lean `v4.34.1` from `LEAN_SYSROOT`, `PATH`, or `mise`.
 
 ## Principles
 
@@ -47,5 +47,5 @@ p3-stack adapts [pstack](https://github.com/cursor/plugins/tree/main/pstack) by 
 
 ## Upstreams
 
-- pstack: synced through `cursor/plugins` commit `0b46ec3` (2026-11-19). Port newer `pstack/` changes from there.
+- pstack: synced through `cursor/plugins` commit `4d5593e` (2026-11-29). Port newer `pstack/` changes from there.
 - p3-stack: this repo forks `uzairansaruzi/p3-stack`, kept as the `upstream` remote. Merge its new commits into `main` by PR.
